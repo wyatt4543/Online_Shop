@@ -1,0 +1,22 @@
+:root{--max-width:1000px}
+body{font-family:system-ui,Segoe UI,Arial;margin:0;padding:0;display:flex;flex-direction:column;align-items:center}
+header{width:100%;background:#222;color:#fff;padding:10px 0}
+nav{max-width:var(--max-width);display:flex;gap:16px;margin:0 auto}
+nav a{color:#aaa;text-decoration:none}
+nav a.active{color:#fff;font-weight:600}
+main{max-width:var(--max-width);padding:20px;width:100%}
+.page{display:none}
+.page.active{display:block}
+.controls{display:flex;gap:8px;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin-bottom:16px}
+.card, .product{border:1px solid #ddd;padding:12px;border-radius:8px}
+.product h4{margin:0 0 8px}
+#cart{border:1px solid #ddd;padding:12px;border-radius:8px;margin-top:12px}
+.hidden{display:none}
+.error{color:#b00020;font-size:0.9em}
+.callout{margin-top:12px;padding:8px;background:#f4f4f4;border-left:4px solid #888}
+label{display:block;margin-bottom:8px}
+input, textarea, select{width:100%;padding:8px;margin-top:4px;border-radius:4px;border:1px solid #ccc}
+button{padding:8px 10px;border-radius:6px;border:0;background:#0b5ed7;color:white;cursor:pointer}
+.muted{color:#666;margin-top:8px}
+#totals{margin-top:8px}

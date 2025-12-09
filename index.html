@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Online Shop</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="#" data-target="home" class="navlink active">Home</a>
+      <a href="#" data-target="about" class="navlink">About</a>
+      <a href="#" data-target="products" class="navlink">Products</a>
+      <a href="#" data-target="contact" class="navlink">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="page active">
+      <h1 id="welcome">Welcome!</h1>
+      <button id="setNameBtn">Set your name</button>
+      <div class="callout">Click Products to browse items.</div>
+    </section>
+
+    <section id="about" class="page">
+      <h2>About Online Shop</h2>
+      <div class="card" data-open="false">
+        <h3>Our Mission</h3>
+        <button class="reveal-btn">Reveal</button>
+        <p class="hidden">We teach JS with a fun demo store.</p>
+      </div>
+    </section>
+
+    <section id="products" class="page">
+      <div class="controls">
+        <input id="search" placeholder="Search products..." />
+        <select id="sort">
+          <option value="default">Sort</option>
+          <option value="price-asc">Price ↑</option>
+          <option value="price-desc">Price ↓</option>
+        </select>
+      </div>
+
+      <div id="productsGrid" class="grid"></div>
+
+      <aside id="cart">
+        <h3>Cart</h3>
+        <div id="cartItems"></div>
+        <div id="totals">
+          <div>Subtotal: $<span id="subtotal">0.00</span></div>
+          <div>Tax (8%): $<span id="tax">0.00</span></div>
+          <div><strong>Total: $<span id="total">0.00</span></strong></div>
+        </div>
+        <button id="clearCart">Clear Cart</button>
+      </aside>
+    </section>
+
+    <section id="contact" class="page">
+      <h2>Contact</h2>
+      <form id="contactForm" novalidate>
+        <label>
+          Name
+          <input id="cname" name="name" required minlength="2" />
+          <span class="error" data-for="cname"></span>
+        </label>
+
+        <label>
+          Email
+          <input id="cemail" name="email" type="email" required />
+          <span class="error" data-for="cemail"></span>
+        </label>
+
+        <label>
+          Message
+          <textarea id="cmsg" name="message" required minlength="10"></textarea>
+          <span class="error" data-for="cmsg"></span>
+        </label>
+
+        <button type="submit">Send</button>
+        <div id="formResult" class="muted"></div>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
